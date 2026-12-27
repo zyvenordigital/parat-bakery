@@ -16,7 +16,7 @@ A 3D scroll website for a concept bakery, designed and built by Zyvenor Digital.
 
 ## How it is built
 
-One `index.html` file with Three.js 0.170.0, and no build step. All 3D models are made in code.
+One `index.html` file, with Three.js 0.170.0 stored in `vendor/`. No build step. All 3D models are made in code.
 
 To change names, prices or colours, edit the block marked `content` in `index.html`.
 To receive orders, add the bakery's number after `wa.me/`, for example `wa.me/923001234567`.

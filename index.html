@@ -60,6 +60,7 @@ main{position:relative;z-index:1}
 [lang=ur]{font:700 1.5em/1 "Noto Nastaliq Urdu",serif;margin-right:.3em}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 .light{color:var(--milk)}
+html:not(.ready) .light{color:var(--maroon)}
 @media(max-width:800px){
  .nav a.m{display:none}
  .step .t{justify-content:flex-end;padding:0 16px 28px;margin:0 -16px;max-width:none;gap:12px;background:linear-gradient(#0000 58%,var(--bg,#0000) 74%)}
@@ -148,7 +149,7 @@ footer .note{grid-column:1/-1;font-size:15px;border-top:1px solid #fff3;padding-
 <div class="sum"><b id="total"></b><a class="btn" id="wa" href="https://wa.me/">Send on WhatsApp</a></div></div></section>
 <footer><div class="big">Parat</div><div><h3>Bakery</h3><p>Gulberg, Lahore</p></div><div><h3>Open</h3><p>Every day, 10 am to 11 pm</p></div><p class="note">Parat is a concept bakery. The menu, prices, address and hours are samples. Designed and built by Zyvenor Digital.</p></footer>
 </main>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/"}}</script>
 <script>
 /* ---------- content: change names, colours and prices here ---------- */
 const RS=n=>'Rs '+n.toLocaleString('en-PK');
